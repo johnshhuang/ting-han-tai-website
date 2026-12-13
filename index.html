@@ -31,7 +31,9 @@ try { const q = new URLSearchParams(location.search).get('theme'); const t = q |
  --portrait-bg:#cdd6e2;
 }
 * { box-sizing:border-box; }
-html { scroll-behavior:smooth; scroll-padding-top:104px; }
+html { scroll-padding-top:104px; }
+/* Let shared links settle as fonts load. Animate in-page navigation after focus. */
+html:focus-within { scroll-behavior:smooth; }
 body { margin:0; background:var(--bg); color:var(--text); font:400 16px/1.8 'Noto Sans TC',sans-serif; -webkit-font-smoothing:antialiased; }
 ::selection { background:var(--accent); color:var(--on-accent); }
 a { color:inherit; text-decoration:none; }
