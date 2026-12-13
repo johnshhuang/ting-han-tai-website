@@ -2,7 +2,7 @@
 
 [瀏覽網站](https://johnshhuang.github.io/ting-han-tai-website/) · [醫師經歷](https://johnshhuang.github.io/ting-han-tai-website/#about) · [12 月 16 日講座](https://johnshhuang.github.io/ting-han-tai-website/#lecture-20261216) · [門診資訊](https://johnshhuang.github.io/ting-han-tai-website/#clinics)
 
-2026 年 12 月 13 日更新。GitHub Pages 已發布[網站版本 `3d385c3`](https://github.com/johnshhuang/ting-han-tai-website/commit/3d385c3ab743b5b854569f068bff1c8a0bcab108)，可查閱[部署紀錄](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49081968984)及[驗收結果](VERIFICATION.md)。網站與原始碼皆公開，保留設計提案、待醫師核稿及 `noindex, nofollow` 標記。
+2026 年 12 月 13 日更新。GitHub Pages 已發布[網站版本 `5169705`](https://github.com/johnshhuang/ting-han-tai-website/commit/516970574b8ae4f3444caa27f48fe54c65205934)，可查閱[部署紀錄](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49082736451)及[驗收結果](VERIFICATION.md)。網站與原始碼皆公開，保留設計提案、待醫師核稿及 `noindex, nofollow` 標記。
 
 ## 網站內容
 

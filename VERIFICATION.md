@@ -2,7 +2,7 @@
 
 ## 2026 年 12 月 13 日 · 新翰骨科診所與健康講座
 
-[公開網站](https://johnshhuang.github.io/ting-han-tai-website/)已部署[版本 `3d385c3`](https://github.com/johnshhuang/ting-han-tai-website/commit/3d385c3ab743b5b854569f068bff1c8a0bcab108)。[GitHub Actions](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49081968984) 執行成功。以未登入的公開網址取回首頁及 22 個素材檔，23 個檔案皆回應 HTTP 200，SHA-256 全部符合本次發布的檔案。[逐檔結果](verification.json)保留在原始碼庫。
+[公開網站](https://johnshhuang.github.io/ting-han-tai-website/)已部署[版本 `5169705`](https://github.com/johnshhuang/ting-han-tai-website/commit/516970574b8ae4f3444caa27f48fe54c65205934)。[GitHub Actions](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49082736451) 執行成功。以未登入的公開網址取回首頁及 22 個素材檔，23 個檔案皆回應 HTTP 200，SHA-256 全部符合本次發布的檔案。[逐檔結果](verification.json)保留在原始碼庫。
 
 | 檢查範圍 | 結果 |
 |---|---|
@@ -11,6 +11,7 @@
 | 活動與新聞 | 講座標題、日期、場次、時間及地址與提供資料一致。模擬講座結束前後的臺灣時間，確認首頁捷徑隱藏，新聞稿與原圖連結保留。原六則報導和八篇發表保留。 |
 | 版面及互動 | 29 項內容與連結檢查、92 組版面與 150 項互動檢查通過。檢視雙主題共 24 張全頁及分段截圖。靜態檢查無錯誤或警告。 |
 | 圖片 | 九張網頁圖合計由 16,068,118 降至 1,446,648 bytes，保留同尺寸 PNG。模擬 WebP 失敗、兩種格式皆無法載入及恢復後重開。兩種瀏覽器皆通過。 |
+| 講座直連 | 以預設動畫設定直接開啟分享網址，確認網頁字型載入後講座標題位於固定導覽列下方。兩種瀏覽器各測試 392 px 及 1440 px 寬度。 |
 | 上線回測 | Chromium 桌機 1440 × 960 深色、WebKit 手機模擬 390 × 844 淺色。兩者均實際開啟及放大三張圖，確認首頁、新聞與院所入口。 |
 
 版面測試以 Chromium 與 WebKit 在 320–1728 px 間各取 23 種寬度，涵蓋深淺兩種主題。手機檢查採瀏覽器模擬。未測試實體手機、掛號完成流程或醫師實際出診。頁尾待核稿與禁止索引設定照舊。
