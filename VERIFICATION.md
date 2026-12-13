@@ -1,5 +1,13 @@
 # 戴廷翰官網驗收紀錄
 
+## 2026 年 12 月 13 日 · 講座 Facebook 按鈕
+
+[12 月 16 日講座](https://johnshhuang.github.io/ting-han-tai-website/#lecture-20261216)已更新至[版本 `cc96dfc`](https://github.com/johnshhuang/ting-han-tai-website/commit/cc96dfc0b360197d1953df7dbb539f0e42d0aadf)。[GitHub Pages 部署](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49091441418)成功，首頁與 22 個素材均回應 HTTP 200，逐檔 SHA-256 一致。[完整驗收結果](verification.json)
+
+- 中時新聞網和健康療天室並列於講座時間、地點下方，保留原始貼文網址。兩篇公開預覽均有發布者、講座名稱及戴廷翰醫師姓名。其餘網站內容與樣式維持不變。
+- Chromium 與 WebKit 在 320 至 1728 像素的 34 種寬度分別檢查深色和淺色模式。136 組畫面中，按鈕皆等寬並列，高度至少 52 像素，文字對比至少 5.5 倍。已檢視 24 張截圖及 4 張線上畫面。
+- 23 項內容與公開版本比對及 158 項互動檢查通過。以桌機鍵盤與模擬手機觸控操作線上按鈕，攔截外部請求核對兩個新分頁的網址。另以未登入的公開請求核對貼文預覽。
+
 ## 2026 年 12 月 13 日 · 萬芳醫院經歷與兩篇講座宣傳
 
 [公開網站](https://johnshhuang.github.io/ting-han-tai-website/)已部署[版本 `ffe972c`](https://github.com/johnshhuang/ting-han-tai-website/commit/ffe972c480b2a35fb691df9d4bca2ffb58d31853)。[GitHub Actions](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49090523482) 執行成功。以未登入的公開網址取回首頁及 22 個素材檔，23 個檔案皆回應 HTTP 200，SHA-256 全部符合本次發布的檔案。[逐檔結果](verification.json)保留在原始碼庫。

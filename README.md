@@ -2,13 +2,13 @@
 
 [瀏覽網站](https://johnshhuang.github.io/ting-han-tai-website/) · [醫師經歷](https://johnshhuang.github.io/ting-han-tai-website/#about) · [12 月 16 日講座](https://johnshhuang.github.io/ting-han-tai-website/#lecture-20261216) · [門診資訊](https://johnshhuang.github.io/ting-han-tai-website/#clinics)
 
-2026 年 12 月 13 日更新。GitHub Pages 已發布[網站版本 `ffe972c`](https://github.com/johnshhuang/ting-han-tai-website/commit/ffe972c480b2a35fb691df9d4bca2ffb58d31853)，可查閱[部署紀錄](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49090523482)及[驗收結果](VERIFICATION.md)。網站與原始碼皆公開，保留設計提案、待醫師核稿及 `noindex, nofollow` 標記。
+2026 年 12 月 13 日更新。GitHub Pages 已發布[網站版本 `cc96dfc`](https://github.com/johnshhuang/ting-han-tai-website/commit/cc96dfc0b360197d1953df7dbb539f0e42d0aadf)，可查閱[部署紀錄](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49091441418)及[驗收結果](VERIFICATION.md)。網站與原始碼皆公開，保留設計提案、待醫師核稿及 `noindex, nofollow` 標記。
 
 ## 網站內容
 
 - 戴廷翰醫師現任新翰骨科診所院長、豐榮醫院骨科主治醫師。過去曾任合杏骨科診所及萬芳醫院骨科主治醫師。
 - 門診區提供三峽新翰骨科診所與新店豐榮醫院的官方預約入口及班表。實際診次以院方最新公告為準。本站不收取預約或病歷資料。
-- 新聞稿共七則。12 月 16 日「預防醫學 強骨樂活」健康講座列於首則，含海報、活動流程表及中時新聞網與健康療天室的 Facebook 宣傳連結。首頁捷徑於臺灣時間 2026 年 12 月 16 日 15:20 隱藏，新聞稿與分享連結繼續保留。
+- 新聞稿共七則。12 月 16 日「預防醫學 強骨樂活」健康講座列於首則，含海報、活動流程表及中時新聞網與健康療天室的 Facebook 宣傳按鈕。首頁捷徑於臺灣時間 2026 年 12 月 16 日 15:20 隱藏，新聞稿與分享連結繼續保留。
 - 既有四項診療專長與八篇學術發表均保留。研究包含五篇回顧研究，其中兩篇明列統合分析，另有三篇 NEJM Images。
 
 ## 預覽與編輯
