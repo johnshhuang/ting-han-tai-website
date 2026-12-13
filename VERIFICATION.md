@@ -1,5 +1,13 @@
 # 戴廷翰官網驗收紀錄
 
+## 2026 年 12 月 13 日 · 指尖紙鶴起飛
+
+[紙鶴版](https://johnshhuang.github.io/ting-han-tai-website/motion.html)已發布[網站版本 `5c5931e`](https://github.com/johnshhuang/ting-han-tai-website/commit/5c5931e48050f4b1172ece4f1e276b5bf66de04e)。[部署紀錄](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49098388145)顯示成功，公開網站的兩頁及 24 個素材均回應 HTTP 200，檔案雜湊與本機相同。
+
+- 紙鶴載入後自動起飛，8.4 秒後停回指尖。Chromium 與 WebKit 分別在本機及公開網址測試桌機深色與手機淺色，整趟保持捲動位置為零。重播、暫停、切換主題、繼續及系統減少動態偏好均通過。本機另核對停用 JavaScript 或無法繪製 Canvas 時的靜態備援。
+- 以 28 種寬度、每 50 毫秒一次檢查飛行邊界。兩版共 392 組排版、第三版 158 項既有互動測試通過，另檢視 22 張全頁及分段截圖。原版、網站文案、連結及所有圖片均未更動。
+- 手機為瀏覽器模擬，未測實體裝置。[逐項資料](verification.json)中的 flight 記錄本次驗收，既有內容檢查沿用下方前一版紀錄。
+
 ## 2026 年 12 月 13 日 · 第三版「紙鶴」
 
 [原版](https://johnshhuang.github.io/ting-han-tai-website/)與[紙鶴版](https://johnshhuang.github.io/ting-han-tai-website/motion.html)均已部署。[網站版本 `1d17b17`](https://github.com/johnshhuang/ting-han-tai-website/commit/1d17b17805954d64216161788a8af1fa4bbbe654)的 [GitHub Pages 工作流程](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49096202945)成功。兩頁與 24 個素材檔在未登入的公開網址皆回應 HTTP 200，SHA-256 與發布版本一致。[逐檔結果](verification.json)
