@@ -33,6 +33,15 @@
      <img src="assets/hand-crane.png" width="1254" height="1254" fetchpriority="high" alt="">
     </picture>
    </div>
+   <button type="button" class="flight-control" hidden aria-label="暫停紙鶴動畫">
+    <svg viewBox="0 0 44 44" aria-hidden="true">
+     <circle cx="22" cy="22" r="19.5"/>
+     <circle class="elapsed" cx="22" cy="22" r="19.5" pathLength="1" transform="rotate(-90 22 22)"/>
+     <path class="pause" d="M19 16v12m6-12v12"/>
+     <path class="play" d="m18 15 11 7-11 7Z"/>
+     <path class="repeat" d="M15.5 20a7 7 0 1 1 .8 6M15 15v5.5h5.5"/>
+    </svg>
+   </button>
   </div>
   <div class="bulletin"><div class="wrap">
    {{teaser}}
