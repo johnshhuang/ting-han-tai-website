@@ -256,6 +256,7 @@ footer { padding:48px 0 28px; }
 }
 .lecture-copy { grid-column:2; grid-row:1; }
 .lecture-poster { grid-column:1; grid-row:1; display:block; cursor:zoom-in; border-radius:var(--r-ctl); }
+.lecture-poster picture,.insight-visual picture { display:block; width:100%; height:100%; }
 .lecture-poster img { width:100%; height:auto; border-radius:inherit; }
 .lecture-series { color:var(--accent); font-size:15px; line-height:1.6; margin-left:-.44em; }
 .lecture h3 { margin:16px 0 12px; font:500 clamp(32px, 3.6vw, 48px)/1.32 'Noto Serif TC',serif; }
@@ -299,6 +300,9 @@ html:has(#viewer[open]) { overflow:hidden; }
 #viewer-zoom img { width:auto; margin:auto; max-height:calc(100vh - 168px); max-height:calc(100dvh - 168px); }
 #viewer-zoom[aria-pressed="true"] { width:max-content; min-width:100%; cursor:zoom-out; }
 #viewer-zoom[aria-pressed="true"] img { max-height:none; max-width:none; }
+#viewer-zoom[hidden] { display:none; }
+#viewer-size:disabled { opacity:.65; cursor:default; }
+#viewer-status { text-align:center; font-size:14px; color:var(--text-dim); padding:48px 16px; }
 #viewer-note { font-size:13px; color:var(--text-dim); padding:12px 20px; }
 @media (max-width:900px) {
  .nav .nav-clinics { display:block; }
@@ -406,47 +410,47 @@ html:has(#viewer[open]) { overflow:hidden; }
    <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg><span>臺大醫院國際會議中心 <span class="room">301 會議廳</span><small>台北市中正區徐州路 2 號</small></span></p>
   </div>
   <div class="lecture-actions">
-   <a class="btn primary" href="assets/lecture-20261216-program.png" data-viewer="活動流程表" data-note="戴廷翰醫師的場次為 14:50–15:20，實際議程以主辦單位公告為準。" target="_blank" rel="noopener noreferrer">查看活動流程表 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h12M8 12h12M8 19h12M3 5h1M3 12h1M3 19h1"/></svg></a>
-   <a class="text-link" href="assets/lecture-20261216-poster.png" data-viewer="講座海報" target="_blank" rel="noopener noreferrer">放大海報 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></a>
+   <a class="btn primary" href="assets/lecture-20261216-program.png" data-preview="assets/lecture-20261216-program.webp" data-viewer="活動流程表" data-note="戴廷翰醫師的場次為 14:50–15:20，實際議程以主辦單位公告為準。" target="_blank" rel="noopener noreferrer">查看活動流程表 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h12M8 12h12M8 19h12M3 5h1M3 12h1M3 19h1"/></svg></a>
+   <a class="text-link" href="assets/lecture-20261216-poster.png" data-preview="assets/lecture-20261216-poster.webp" data-viewer="講座海報" target="_blank" rel="noopener noreferrer">放大海報 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></a>
   </div>
  </div>
- <a class="lecture-poster" href="assets/lecture-20261216-poster.png" data-viewer="講座海報" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="放大戴廷翰醫師講座海報">
-  <img src="assets/lecture-20261216-poster.png" alt="「預防醫學 強骨樂活」講座海報，戴廷翰醫師主講「懂吃動次　生活隨手增肌減脂微改變」" width="1206" height="1210" loading="lazy" decoding="async">
+ <a class="lecture-poster" href="assets/lecture-20261216-poster.png" data-preview="assets/lecture-20261216-poster.webp" data-viewer="講座海報" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="放大戴廷翰醫師講座海報">
+  <picture><source srcset="assets/lecture-20261216-poster.webp" type="image/webp"><img src="assets/lecture-20261216-poster.png" alt="「預防醫學 強骨樂活」講座海報，戴廷翰醫師主講「懂吃動次　生活隨手增肌減脂微改變」" width="1206" height="1210" loading="lazy" fetchpriority="high" decoding="async"></picture>
  </a>
 </article>
 <div class="insights-grid">
 <a class="insight" href="https://www.healthnews.com.tw/article/69513" target="_blank" rel="noopener noreferrer" data-news-id="1">
- <div class="insight-visual"><img src="assets/news-hand-care.png" alt="手掌陶瓷雕塑與亞麻布，象徵手部照護的原創示意圖" width="1536" height="1024" loading="lazy" decoding="async"></div>
+ <div class="insight-visual"><picture><source srcset="assets/news-hand-care.webp" type="image/webp"><img src="assets/news-hand-care.png" alt="手掌陶瓷雕塑與亞麻布，象徵手部照護的原創示意圖" width="1536" height="1024" loading="lazy" fetchpriority="low" decoding="async"></picture></div>
  <div class="insight-body"><div class="insight-meta"><span class="topic">手部照護</span><time class="date" datetime="2026-09-02">2026.09.02</time></div>
  <h3>傷口很小，<br>手指卻彎不動？</h3><p class="insight-description">一則關於手部肌腱損傷的報導，提醒我們關注表面傷口之外的活動與功能。</p>
  <div class="insight-bottom"><span>健康醫療網 · 閱讀報導</span><span class="arrow" aria-hidden="true">↗</span></div></div>
 </a>
 <a class="insight" href="https://www.chinatimes.com/realtimenews/20260814003340-260418" target="_blank" rel="noopener noreferrer" data-news-id="2">
- <div class="insight-visual"><img src="assets/news-prp.png" alt="透明檢體瓶與金色液體，呼應 PRP 主題的原創示意圖" width="1536" height="1024" loading="lazy" decoding="async"></div>
+ <div class="insight-visual"><picture><source srcset="assets/news-prp.webp" type="image/webp"><img src="assets/news-prp.png" alt="透明檢體瓶與金色液體，呼應 PRP 主題的原創示意圖" width="1536" height="1024" loading="lazy" fetchpriority="low" decoding="async"></picture></div>
  <div class="insight-body"><div class="insight-meta"><span class="topic">PRP 衛教</span><time class="date" datetime="2026-08-14">2026.08.14</time></div>
  <h3>一次認識 PRP：<br>從製備到治療評估</h3><p class="insight-description">戴醫師在報導中說明自體血小板血漿的製備概念，及接受治療前的評估重點。</p>
  <div class="insight-bottom"><span>中時新聞網 · 閱讀報導</span><span class="arrow" aria-hidden="true">↗</span></div></div>
 </a>
 <a class="insight" href="https://money.udn.com/money/story/11800/9644062" target="_blank" rel="noopener noreferrer" data-news-id="3">
- <div class="insight-visual"><img src="assets/news-finger-injury.png" alt="汽車門把與柔和光影，呼應手指夾傷主題的原創示意圖" width="1536" height="1024" loading="lazy" decoding="async"></div>
+ <div class="insight-visual"><picture><source srcset="assets/news-finger-injury.webp" type="image/webp"><img src="assets/news-finger-injury.png" alt="汽車門把與柔和光影，呼應手指夾傷主題的原創示意圖" width="1536" height="1024" loading="lazy" fetchpriority="low" decoding="async"></picture></div>
  <div class="insight-body"><div class="insight-meta"><span class="topic">手指外傷</span><time class="date" datetime="2026-07-22">2026.07.22</time></div>
  <h3>手指夾傷後，<br>為什麼伸不直？</h3><p class="insight-description">從手指外傷案例，認識伸肌腱損傷與鈕扣指畸形相關的評估議題。</p>
  <div class="insight-bottom"><span>經濟日報 · 閱讀報導</span><span class="arrow" aria-hidden="true">↗</span></div></div>
 </a>
 <a class="insight" href="https://www.ctee.com.tw/news/20260603701794-430503" target="_blank" rel="noopener noreferrer" data-news-id="4">
- <div class="insight-visual"><img src="assets/news-thumb.png" alt="拇指向上的陶瓷手部雕塑，象徵手部功能的原創示意圖" width="1536" height="1024" loading="lazy" decoding="async"></div>
+ <div class="insight-visual"><picture><source srcset="assets/news-thumb.webp" type="image/webp"><img src="assets/news-thumb.png" alt="拇指向上的陶瓷手部雕塑，象徵手部功能的原創示意圖" width="1536" height="1024" loading="lazy" fetchpriority="low" decoding="async"></picture></div>
  <div class="insight-body"><div class="insight-meta"><span class="topic">拇指肌腱</span><time class="date" datetime="2026-06-03">2026.06.03</time></div>
  <h3>大拇指切傷後，<br>為何無法比讚？</h3><p class="insight-description">從拇指外傷報導，認識伸拇指肌腱損傷與手部活動功能的關係。</p>
  <div class="insight-bottom"><span>工商時報 · 閱讀報導</span><span class="arrow" aria-hidden="true">↗</span></div></div>
 </a>
 <a class="insight" href="https://ntpu-econalumni.com/post/764/" target="_blank" rel="noopener noreferrer" data-news-id="5">
- <div class="insight-visual"><img src="assets/news-healthy-living.png" alt="啞鈴、水果、毛巾與書本，象徵健康生活的原創示意圖" width="1536" height="1024" loading="lazy" decoding="async"></div>
+ <div class="insight-visual"><picture><source srcset="assets/news-healthy-living.webp" type="image/webp"><img src="assets/news-healthy-living.png" alt="啞鈴、水果、毛巾與書本，象徵健康生活的原創示意圖" width="1536" height="1024" loading="lazy" fetchpriority="low" decoding="async"></picture></div>
  <div class="insight-body"><div class="insight-meta"><span class="topic">健康講座 · 活動回顧</span><time class="date" datetime="2026-03-24">2026.03.24</time></div>
  <h3>懂吃、懂動，<br>累積日常的健康</h3><p class="insight-description">北大經濟系系友會健康講座回顧，分享飲食、肌力與骨骼健康的日常實踐。</p>
  <div class="insight-bottom"><span>北大經濟系系友會 · 閱讀回顧</span><span class="arrow" aria-hidden="true">↗</span></div></div>
 </a>
 <a class="insight" href="https://act.chinatimes.com/market/content.aspx?AdID=21738" target="_blank" rel="noopener noreferrer" data-news-id="6">
- <div class="insight-visual"><img src="assets/news-trauma.png" alt="安全帽與車鑰匙，呼應交通事故後照護的原創示意圖" width="1536" height="1024" loading="lazy" decoding="async"></div>
+ <div class="insight-visual"><picture><source srcset="assets/news-trauma.webp" type="image/webp"><img src="assets/news-trauma.png" alt="安全帽與車鑰匙，呼應交通事故後照護的原創示意圖" width="1536" height="1024" loading="lazy" fetchpriority="low" decoding="async"></picture></div>
  <div class="insight-body"><div class="insight-meta"><span class="topic">外傷照護</span><span class="date">媒體專題</span></div>
  <h3>車禍瘀青腫脹遲未消退？醫師提醒當心閉合性去套傷</h3><p class="insight-description">從車禍後持續的瘀青與腫脹，認識閉合性去套傷的評估議題。</p>
  <div class="insight-bottom"><span>中時新聞網 · 閱讀報導</span><span class="arrow" aria-hidden="true">↗</span></div></div>
@@ -465,7 +469,7 @@ html:has(#viewer[open]) { overflow:hidden; }
   <div class="clinic-secondary">
    <a class="text-link" href="https://web.cxms.com.tw/xha/hosp.php" target="_blank" rel="noopener noreferrer">門診班表 <span aria-hidden="true">↗</span></a>
    <a class="text-link" href="https://xhbone.com.tw/" target="_blank" rel="noopener noreferrer">診所官網 <span aria-hidden="true">↗</span></a>
-   <a class="text-link" href="assets/xinhan-clinic.png" data-viewer="新翰骨科診所簡介" data-note="圖中為例行診次，掛號前請以診所最新班表為準。" target="_blank" rel="noopener noreferrer">診所簡介 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></svg></a>
+   <a class="text-link" href="assets/xinhan-clinic.png" data-preview="assets/xinhan-clinic.webp" data-viewer="新翰骨科診所簡介" data-note="圖中為例行診次，掛號前請以診所最新班表為準。" target="_blank" rel="noopener noreferrer">診所簡介 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></svg></a>
   </div>
  </article>
  <article class="clinic"><div class="clinic-location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg>新北・新店</div><h3>豐榮醫院</h3><p class="clinic-en">Xindian · New Taipei City</p><p class="clinic-description">豐榮醫院骨科團隊提供手外科、骨折創傷與骨質疏鬆等診療服務，評估骨骼健康與活動功能。</p><div class="clinic-info"><p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v11H3ZM9 21v-8h6v8"/></svg>新北市新店區安德街 26 巷 3 號</p><p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 4 5-2 3c2 3 3 4 6 6l3-2 5 4-2 3C10 23 1 14 2 5Z"/></svg><a href="tel:+886222122111">02-2212-2111</a></p></div><a class="btn" href="https://frhosp.smartclinics.tw/" target="_blank" rel="noopener noreferrer">豐榮醫院網路掛號 <span class="arrow" aria-hidden="true">↗</span></a><div class="clinic-secondary"><a class="text-link" href="https://frhosp.rghealth.com.tw/醫療團隊/骨科/" target="_blank" rel="noopener noreferrer">骨科團隊 <span aria-hidden="true">↗</span></a><a class="text-link" href="https://frhosp.rghealth.com.tw/門診時刻表/" target="_blank" rel="noopener noreferrer">門診時刻表 <span aria-hidden="true">↗</span></a></div></article>
@@ -479,6 +483,7 @@ html:has(#viewer[open]) { overflow:hidden; }
   <button id="viewer-close" type="button" aria-label="關閉圖片" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
  </div>
  <div class="viewer-stage" tabindex="0" role="region" aria-label="圖片檢視區">
+  <p id="viewer-status" role="status" hidden></p>
   <button type="button" id="viewer-zoom" aria-label="放大圖片" aria-pressed="false"><img alt="圖片載入中"></button>
  </div>
  <p id="viewer-note" hidden></p>
@@ -512,10 +517,18 @@ if (lectureLink && lectureEnd) {
  document.addEventListener('visibilitychange', updateShortcut);
 }
 
+// Keep the original PNG available when the smaller delivery format is unreachable.
+document.querySelectorAll('picture img').forEach(img => {
+ const fallback = () => img.parentElement.querySelector('source')?.remove();
+ if (img.currentSrc && img.complete && !img.naturalWidth) fallback();
+ else img.addEventListener('error', fallback, { once:true });
+});
+
 const viewer = document.getElementById('viewer');
 if (typeof viewer.showModal === 'function') {
  const zoom = document.getElementById('viewer-zoom');
  const image = zoom.querySelector('img');
+ const viewerStatus = document.getElementById('viewer-status');
  const sizeButton = document.getElementById('viewer-size');
  let opener;
  const stage = viewer.querySelector('.viewer-stage');
@@ -546,7 +559,10 @@ if (typeof viewer.showModal === 'function') {
    note.hidden = !note.textContent;
    setZoom(false);
    image.alt = link.dataset.viewer;
-   image.src = link.href;
+   viewerStatus.textContent = '圖片載入中…';
+   viewerStatus.hidden = false;
+   sizeButton.disabled = zoom.hidden = true;
+   image.src = link.dataset.preview || link.href;
    viewer.showModal();
   });
  });
@@ -561,9 +577,13 @@ if (typeof viewer.showModal === 'function') {
   const box = viewer.getBoundingClientRect();
   if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) viewer.close();
  });
+ image.addEventListener('load', () => {
+  viewerStatus.hidden = true;
+  sizeButton.disabled = zoom.hidden = false;
+ });
  image.addEventListener('error', () => {
-  note.hidden = false;
-  note.textContent = '圖片暫時無法載入，請稍後再試。';
+  if (image.src !== full.href) { image.src = full.href; return; }
+  viewerStatus.textContent = '圖片暫時無法載入，請稍後再試。';
  });
 }
 const menuButton = document.getElementById('menu-toggle');
