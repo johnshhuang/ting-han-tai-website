@@ -5,9 +5,10 @@
 戴醫師提供新翰骨科診所簡介、講座海報和流程表。三張 PNG 均完整保留，另備同尺寸 WebP 供網頁讀取。原有六張新聞配圖也採相同方式。
 
 - [新翰骨科診所簡介](assets/xinhan-clinic.png)列出院長、聯絡方式與例行診次。圖中 QR Code 指向[診所官網](https://xhbone.com.tw/)。[醫師簡介](https://xhbone.com.tw/index.php/web/intro)列戴廷翰為院長。[交通資訊](https://xhbone.com.tw/index.php/web/trans)所列地址為新北市三峽區文化路 66 號，電話為 02-2673-8690。
-- 新翰提供[線上預約](https://web.cxms.com.tw/xha/post.php)與[每週班表](https://web.cxms.com.tw/xha/hosp.php)。依醫師提供的最新經歷，合杏骨科診所列為前職，移除合杏門診及掛號入口。
+- 新翰提供[線上預約](https://web.cxms.com.tw/xha/post.php)與[每週班表](https://web.cxms.com.tw/xha/hosp.php)。依醫師提供的最新經歷，合杏骨科診所及萬芳醫院均列為前職，職稱為前骨科主治醫師。
 - 保留[豐榮醫院骨科](https://frhosp.rghealth.com.tw/醫療團隊/骨科/)，採用院方目前連結的[掛號系統](https://frhosp.smartclinics.tw/)與[門診時刻表](https://frhosp.rghealth.com.tw/門診時刻表/)。
 - [海報](assets/lecture-20261216-poster.png)與[活動流程表](assets/lecture-20261216-program.png)均使用「懂吃動次」。日期採醫師提供的 2026 年 12 月 16 日。14:50–15:20 為戴醫師的專題講座 3，地點是臺大醫院國際會議中心 301 會議廳。活動議程以主辦方最新公告為準。
+- 同場講座的 Facebook 宣傳貼文來自[中時新聞網](https://www.facebook.com/CTfans/posts/pfbid0dMdaXqrjwum2SsENyAGbaYsRfwLTZG4HFbxVMicXMZDW6pySZ1863Gmv9BUAdgxml)與[健康療天室](https://www.facebook.com/groups/1378468402807276/posts/2081167269204049)。兩個原始網址皆列在既有講座下方，公開預覽均可對應講座和戴醫師。
 - 班表為動態資訊，網頁直接連結院方。診所簡介附有例行看診時段，無法據此推定個別日期的出診、代診或停診狀態。
 
 ## 2026 年 10 月 26 日來源紀錄

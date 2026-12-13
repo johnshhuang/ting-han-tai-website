@@ -1,6 +1,15 @@
 # 戴廷翰官網驗收紀錄
 
-## 2026 年 12 月 13 日 · 新翰骨科診所與健康講座
+## 2026 年 12 月 13 日 · 萬芳醫院經歷與兩篇講座宣傳
+
+[公開網站](https://johnshhuang.github.io/ting-han-tai-website/)已部署[版本 `ffe972c`](https://github.com/johnshhuang/ting-han-tai-website/commit/ffe972c480b2a35fb691df9d4bca2ffb58d31853)。[GitHub Actions](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49090523482) 執行成功。以未登入的公開網址取回首頁及 22 個素材檔，23 個檔案皆回應 HTTP 200，SHA-256 全部符合本次發布的檔案。[逐檔結果](verification.json)保留在原始碼庫。
+
+- 萬芳醫院與合杏骨科診所均列為前職。比對前後兩版，除新增職務、兩篇貼文與講座卡片的相關樣式外，其餘網頁內容一致。
+- [12 月 16 日講座](https://johnshhuang.github.io/ting-han-tai-website/#lecture-20261216)的兩個 Facebook 連結均保留原始網址。兩篇貼文的公開預覽均回應 HTTP 200，含發布者名稱、戴廷翰及「預防醫學 強骨樂活」。
+- 公開頁以 Chromium 桌機鍵盤及 WebKit 手機觸控模擬，分別驗證兩個連結的另開分頁目標。測試攔截外站分頁的導向請求，比對網址。貼文預覽另以未登入的公開請求查核。
+- 21 項內容及線上比對、92 組版面和 158 項互動檢查通過。檢視深淺兩種主題共 24 張全頁及分段截圖。靜態檢查無錯誤或警告。
+
+## 2026 年 12 月 13 日 · 新翰骨科診所與健康講座（前版）
 
 [公開網站](https://johnshhuang.github.io/ting-han-tai-website/)已部署[版本 `5169705`](https://github.com/johnshhuang/ting-han-tai-website/commit/516970574b8ae4f3444caa27f48fe54c65205934)。[GitHub Actions](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49082736451) 執行成功。以未登入的公開網址取回首頁及 22 個素材檔，23 個檔案皆回應 HTTP 200，SHA-256 全部符合本次發布的檔案。[逐檔結果](verification.json)保留在原始碼庫。
 
