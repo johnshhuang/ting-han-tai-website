@@ -1,108 +1,172 @@
 {
   "checks": [
     {
-      "name": "Publisher URLs exactly match links in the request",
+      "name": "same original content",
       "pass": true
     },
     {
-      "name": "Previous roles in order",
+      "name": "original only adds the link in the header",
       "pass": true
     },
     {
-      "name": "Wanfang named once, as prior role only",
+      "name": "return to original",
       "pass": true
     },
     {
-      "name": "Current roles unchanged",
+      "name": "default landing otherwise identical",
       "pass": true
     },
     {
-      "name": "Instagram message controls excluded",
+      "name": "all outbound links identical",
       "pass": true
     },
     {
-      "name": "Both links occur once in the existing December lecture",
+      "name": "shared .lecture",
       "pass": true
     },
     {
-      "name": "Both Facebook href values exact",
+      "name": "shared .clinic-grid",
       "pass": true
     },
     {
-      "name": "Publisher labels match the linked destinations",
+      "name": "shared .appointments",
       "pass": true
     },
     {
-      "name": "Both open safely in new tabs",
+      "name": "shared .timeline",
       "pass": true
     },
     {
-      "name": "Facebook links have descriptive labels",
+      "name": "shared .credentials",
       "pass": true
     },
     {
-      "name": "No embedded Facebook widgets, tracking media or forms",
+      "name": "shared .specialties",
       "pass": true
     },
     {
-      "name": "All previous links unchanged",
+      "name": "shared [data-news-id]",
       "pass": true
     },
     {
-      "name": "Same number of stories and publications",
+      "name": "shared [data-pmid]",
       "pass": true
     },
     {
-      "name": "Same program and poster controls",
+      "name": "shared .portrait-light",
       "pass": true
     },
     {
-      "name": "No new missing anchors or duplicate IDs",
+      "name": "shared .portrait-dark",
       "pass": true
     },
     {
-      "name": "All 22 assets match prior published files",
+      "name": "shared dialog",
       "pass": true
     },
     {
-      "name": "Unchanged outside Facebook group and its scoped styles",
+      "name": "both social posts unchanged",
       "pass": true
     },
     {
-      "name": "Two Facebook icons with visible publisher names",
+      "name": "index anchored sections",
       "pass": true
     },
     {
-      "name": "Both links above program controls immediately after lecture details",
+      "name": "index unique headline",
       "pass": true
     },
     {
-      "name": "Link attributes exactly retained",
+      "name": "index source files",
       "pass": true
     },
     {
-      "name": "中時新聞網 public response and lecture metadata",
+      "name": "index proposal intact",
       "pass": true
     },
     {
-      "name": "健康療天室 public response and lecture metadata",
+      "name": "index no data collection or embedded media",
       "pass": true
     },
     {
-      "name": "Live HTML exactly equals reviewed file",
+      "name": "index interactive regression",
+      "pass": true
+    },
+    {
+      "name": "index static audit",
+      "pass": true
+    },
+    {
+      "name": "motion anchored sections",
+      "pass": true
+    },
+    {
+      "name": "motion unique headline",
+      "pass": true
+    },
+    {
+      "name": "motion source files",
+      "pass": true
+    },
+    {
+      "name": "motion proposal intact",
+      "pass": true
+    },
+    {
+      "name": "motion no data collection or embedded media",
+      "pass": true
+    },
+    {
+      "name": "motion interactive regression",
+      "pass": true
+    },
+    {
+      "name": "motion static audit",
+      "pass": true
+    },
+    {
+      "name": "392 pages checked",
+      "pass": true
+    },
+    {
+      "name": "existing 22 assets unchanged",
+      "pass": true
+    },
+    {
+      "name": "render reproducible",
+      "pass": true
+    },
+    {
+      "name": "two browser switches",
+      "pass": true
+    },
+    {
+      "name": "two outgoing Facebook URLs supported",
+      "pass": true
+    },
+    {
+      "name": "live files",
+      "pass": true
+    },
+    {
+      "name": "live round trip",
+      "pass": true
+    },
+    {
+      "name": "live lecture shortcuts",
       "pass": true
     }
   ],
   "pageErrors": 0,
-  "passed": 23,
-  "html_sha256": "20bc67b8d41e30d2ebca1e53c5a4a24ddaf21dfaeddcacdd72fc06d1e91924ce",
+  "passed": 39,
+  "html_sha256": "82f4df507b4cc02ba80de57a34d3a105467054bbab94654cab49cc23a501fecc",
   "portrait_matches_supplied_original": true,
   "art_class": {
     "fail": 0,
     "warn": 0
   },
   "visual_review": {
-    "fullpage_and_slices_reviewed": 24,
+    "fullpage_and_slices_reviewed": 46,
     "live_views_reviewed": 4,
     "themes": [
       "dark",
@@ -501,6 +565,225 @@
     "research"
   ],
   "deployment": {
+    "verified_at": "2026-12-13T18:05:51.990101+08:00",
+    "url": "https://johnshhuang.github.io/ting-han-tai-website/",
+    "deployed_commit": "1d17b17805954d64216161788a8af1fa4bbbe654",
+    "run_id": 49096202945,
+    "run_url": "https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49096202945",
+    "conclusion": "success",
+    "files": [
+      {
+        "path": "index.html",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/",
+        "status": 200,
+        "bytes": 69222,
+        "sha256": "82f4df507b4cc02ba80de57a34d3a105467054bbab94654cab49cc23a501fecc",
+        "matches_local": true
+      },
+      {
+        "path": "motion.html",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/motion.html",
+        "status": 200,
+        "bytes": 75157,
+        "sha256": "5f0d598c7fdc82238cc1635f9634fc398fd0a9b2c34fc6ee6b9cdf0212de61b6",
+        "matches_local": true
+      },
+      {
+        "path": "assets/favicon.svg",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/favicon.svg",
+        "status": 200,
+        "bytes": 331,
+        "sha256": "3f46b7b443869cd5f33e0599b413a07f9b918257a34d02b90fc088d6f24fd1de",
+        "matches_local": true
+      },
+      {
+        "path": "assets/hand-crane.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/hand-crane.png",
+        "status": 200,
+        "bytes": 1350670,
+        "sha256": "ff6414e3b664d7904e42454f8f1afa5cfe872abbe18ab245cc4ca57dc16a694b",
+        "matches_local": true
+      },
+      {
+        "path": "assets/hand-crane.webp",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/hand-crane.webp",
+        "status": 200,
+        "bytes": 257378,
+        "sha256": "92f812eeb731977c02d9da2d388dfd692a36aa2180fd0888b392af643c37f581",
+        "matches_local": true
+      },
+      {
+        "path": "assets/hand-sculpture.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/hand-sculpture.png",
+        "status": 200,
+        "bytes": 1834000,
+        "sha256": "cce99c4995dc2101b4dc2df24e9a0cf83a10cd6c570a268806ca02bf137ee31d",
+        "matches_local": true
+      },
+      {
+        "path": "assets/lecture-20261216-poster.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-poster.png",
+        "status": 200,
+        "bytes": 1186994,
+        "sha256": "f207f000dd67e07b074532f94edb477d48aefc83b74fef9d9b67bcfb05c473bf",
+        "matches_local": true
+      },
+      {
+        "path": "assets/lecture-20261216-poster.webp",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-poster.webp",
+        "status": 200,
+        "bytes": 185786,
+        "sha256": "4eda2d9dd5386fa790a695280d7f703b728b8df8407cfba1e377f2b411ba816e",
+        "matches_local": true
+      },
+      {
+        "path": "assets/lecture-20261216-program.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-program.png",
+        "status": 200,
+        "bytes": 690403,
+        "sha256": "9944d78c28cb9685170fdd41cb13c5e1bec0e0da53960443f72f61760bf8086b",
+        "matches_local": true
+      },
+      {
+        "path": "assets/lecture-20261216-program.webp",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-program.webp",
+        "status": 200,
+        "bytes": 180206,
+        "sha256": "d423d94edaadd321a85ef48fc0b9fb5af56b06cc518f7c15ca815942272a1562",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-finger-injury.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-finger-injury.png",
+        "status": 200,
+        "bytes": 2283197,
+        "sha256": "3c00d69e165892f84fa846920ecc8f0eabe2738ee0da2c862459d36eb641ab94",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-finger-injury.webp",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-finger-injury.webp",
+        "status": 200,
+        "bytes": 154402,
+        "sha256": "530cf97eec4b6ea55485c8ce3aade5bf9e63cbaae92684bc421a53aee16e2d65",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-hand-care.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-hand-care.png",
+        "status": 200,
+        "bytes": 2159289,
+        "sha256": "9060b1b4ffb420c2bb5eaa8955d939824822ed142248167ab8938892c0d43c67",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-hand-care.webp",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-hand-care.webp",
+        "status": 200,
+        "bytes": 131354,
+        "sha256": "aca6e4b1dfe0fdd077532065c5cb63f60c2e6a57546bd950001d3a7d2b653dff",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-healthy-living.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-healthy-living.png",
+        "status": 200,
+        "bytes": 2211216,
+        "sha256": "88a183f37402083b76d2559629702d1362331f5c89d2328a700df68b18011f31",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-healthy-living.webp",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-healthy-living.webp",
+        "status": 200,
+        "bytes": 161490,
+        "sha256": "9e522c75494166051c27c23109024bde502a94367dbb4a0975dd35776a0f3d09",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-prp.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-prp.png",
+        "status": 200,
+        "bytes": 2208165,
+        "sha256": "3dae205efc0da3c5705d096263ccd72cd3782a1136e1cde0d010794cbe4aa97e",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-prp.webp",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-prp.webp",
+        "status": 200,
+        "bytes": 161276,
+        "sha256": "27807ace5472b0592b4c69d3ef26462bf58facea61ca44235e8b69ab351602b7",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-thumb.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-thumb.png",
+        "status": 200,
+        "bytes": 1889499,
+        "sha256": "cf8789817ad39157ecc0c3443cc75ba29ece86f62fbcc23f062b723b78a07b8e",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-thumb.webp",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-thumb.webp",
+        "status": 200,
+        "bytes": 87360,
+        "sha256": "075a2e02d3d3f2f610b4e42dc363d1d74a837b8455e45b32842f4fa22b2b1d9c",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-trauma.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-trauma.png",
+        "status": 200,
+        "bytes": 2345502,
+        "sha256": "90b6106ac345cf39d94daa10e96191974dd2d63ba99330011eb8d3ff5ea38a93",
+        "matches_local": true
+      },
+      {
+        "path": "assets/news-trauma.webp",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-trauma.webp",
+        "status": 200,
+        "bytes": 179988,
+        "sha256": "54cd2ebd9fa8e1ee4214da5620e4046492220846e8c1fa658115f11e7da37e1b",
+        "matches_local": true
+      },
+      {
+        "path": "assets/ting-han-tai-portrait-dark.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/ting-han-tai-portrait-dark.png",
+        "status": 200,
+        "bytes": 1661780,
+        "sha256": "6131ed3fff70246688fc26e01004b8ec7d8e37469a2e42876b48cf1be6dfe2ff",
+        "matches_local": true
+      },
+      {
+        "path": "assets/ting-han-tai-portrait-light.jpg",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/ting-han-tai-portrait-light.jpg",
+        "status": 200,
+        "bytes": 63844,
+        "sha256": "68c3c519de4f16b976f063d36d6f208ba4670e8fd2f8b69c3e836faaa0b77b8b",
+        "matches_local": true
+      },
+      {
+        "path": "assets/xinhan-clinic.png",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/xinhan-clinic.png",
+        "status": 200,
+        "bytes": 1093853,
+        "sha256": "08d2c755a1b84fd402dd57a55636ac4890eadd8fa45caafb81b09593bc625cc9",
+        "matches_local": true
+      },
+      {
+        "path": "assets/xinhan-clinic.webp",
+        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/xinhan-clinic.webp",
+        "status": 200,
+        "bytes": 204786,
+        "sha256": "80666baf4f9eac629e251c6cfbc988811eff09ad0c2edfd287a1e3f2a1caa5b1",
+        "matches_local": true
+      }
+    ],
+    "all_match": true
+  },
+  "previous_deployment": {
     "verified_at": "2026-12-13T17:14:49.732467+08:00",
     "url": "https://johnshhuang.github.io/ting-han-tai-website/",
     "deployed_commit": "cc96dfc0b360197d1953df7dbb539f0e42d0aadf",
@@ -695,201 +978,6 @@
     ],
     "all_match": true
   },
-  "previous_deployment": {
-    "verified_at": "2026-12-13T17:05:10.431160+08:00",
-    "url": "https://johnshhuang.github.io/ting-han-tai-website/",
-    "deployed_commit": "ffe972c480b2a35fb691df9d4bca2ffb58d31853",
-    "run_id": 49090523482,
-    "run_url": "https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49090523482",
-    "conclusion": "success",
-    "files": [
-      {
-        "path": "index.html",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/",
-        "status": 200,
-        "bytes": 65562,
-        "sha256": "142ce75d310fc1024d92d48af80adeacb1e5884ff8d60415f8ea91441e813732",
-        "matches_local": true
-      },
-      {
-        "path": "assets/favicon.svg",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/favicon.svg",
-        "status": 200,
-        "bytes": 331,
-        "sha256": "3f46b7b443869cd5f33e0599b413a07f9b918257a34d02b90fc088d6f24fd1de",
-        "matches_local": true
-      },
-      {
-        "path": "assets/hand-sculpture.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/hand-sculpture.png",
-        "status": 200,
-        "bytes": 1834000,
-        "sha256": "cce99c4995dc2101b4dc2df24e9a0cf83a10cd6c570a268806ca02bf137ee31d",
-        "matches_local": true
-      },
-      {
-        "path": "assets/lecture-20261216-poster.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-poster.png",
-        "status": 200,
-        "bytes": 1186994,
-        "sha256": "f207f000dd67e07b074532f94edb477d48aefc83b74fef9d9b67bcfb05c473bf",
-        "matches_local": true
-      },
-      {
-        "path": "assets/lecture-20261216-poster.webp",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-poster.webp",
-        "status": 200,
-        "bytes": 185786,
-        "sha256": "4eda2d9dd5386fa790a695280d7f703b728b8df8407cfba1e377f2b411ba816e",
-        "matches_local": true
-      },
-      {
-        "path": "assets/lecture-20261216-program.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-program.png",
-        "status": 200,
-        "bytes": 690403,
-        "sha256": "9944d78c28cb9685170fdd41cb13c5e1bec0e0da53960443f72f61760bf8086b",
-        "matches_local": true
-      },
-      {
-        "path": "assets/lecture-20261216-program.webp",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-program.webp",
-        "status": 200,
-        "bytes": 180206,
-        "sha256": "d423d94edaadd321a85ef48fc0b9fb5af56b06cc518f7c15ca815942272a1562",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-finger-injury.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-finger-injury.png",
-        "status": 200,
-        "bytes": 2283197,
-        "sha256": "3c00d69e165892f84fa846920ecc8f0eabe2738ee0da2c862459d36eb641ab94",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-finger-injury.webp",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-finger-injury.webp",
-        "status": 200,
-        "bytes": 154402,
-        "sha256": "530cf97eec4b6ea55485c8ce3aade5bf9e63cbaae92684bc421a53aee16e2d65",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-hand-care.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-hand-care.png",
-        "status": 200,
-        "bytes": 2159289,
-        "sha256": "9060b1b4ffb420c2bb5eaa8955d939824822ed142248167ab8938892c0d43c67",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-hand-care.webp",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-hand-care.webp",
-        "status": 200,
-        "bytes": 131354,
-        "sha256": "aca6e4b1dfe0fdd077532065c5cb63f60c2e6a57546bd950001d3a7d2b653dff",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-healthy-living.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-healthy-living.png",
-        "status": 200,
-        "bytes": 2211216,
-        "sha256": "88a183f37402083b76d2559629702d1362331f5c89d2328a700df68b18011f31",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-healthy-living.webp",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-healthy-living.webp",
-        "status": 200,
-        "bytes": 161490,
-        "sha256": "9e522c75494166051c27c23109024bde502a94367dbb4a0975dd35776a0f3d09",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-prp.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-prp.png",
-        "status": 200,
-        "bytes": 2208165,
-        "sha256": "3dae205efc0da3c5705d096263ccd72cd3782a1136e1cde0d010794cbe4aa97e",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-prp.webp",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-prp.webp",
-        "status": 200,
-        "bytes": 161276,
-        "sha256": "27807ace5472b0592b4c69d3ef26462bf58facea61ca44235e8b69ab351602b7",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-thumb.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-thumb.png",
-        "status": 200,
-        "bytes": 1889499,
-        "sha256": "cf8789817ad39157ecc0c3443cc75ba29ece86f62fbcc23f062b723b78a07b8e",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-thumb.webp",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-thumb.webp",
-        "status": 200,
-        "bytes": 87360,
-        "sha256": "075a2e02d3d3f2f610b4e42dc363d1d74a837b8455e45b32842f4fa22b2b1d9c",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-trauma.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-trauma.png",
-        "status": 200,
-        "bytes": 2345502,
-        "sha256": "90b6106ac345cf39d94daa10e96191974dd2d63ba99330011eb8d3ff5ea38a93",
-        "matches_local": true
-      },
-      {
-        "path": "assets/news-trauma.webp",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-trauma.webp",
-        "status": 200,
-        "bytes": 179988,
-        "sha256": "54cd2ebd9fa8e1ee4214da5620e4046492220846e8c1fa658115f11e7da37e1b",
-        "matches_local": true
-      },
-      {
-        "path": "assets/ting-han-tai-portrait-dark.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/ting-han-tai-portrait-dark.png",
-        "status": 200,
-        "bytes": 1661780,
-        "sha256": "6131ed3fff70246688fc26e01004b8ec7d8e37469a2e42876b48cf1be6dfe2ff",
-        "matches_local": true
-      },
-      {
-        "path": "assets/ting-han-tai-portrait-light.jpg",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/ting-han-tai-portrait-light.jpg",
-        "status": 200,
-        "bytes": 63844,
-        "sha256": "68c3c519de4f16b976f063d36d6f208ba4670e8fd2f8b69c3e836faaa0b77b8b",
-        "matches_local": true
-      },
-      {
-        "path": "assets/xinhan-clinic.png",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/xinhan-clinic.png",
-        "status": 200,
-        "bytes": 1093853,
-        "sha256": "08d2c755a1b84fd402dd57a55636ac4890eadd8fa45caafb81b09593bc625cc9",
-        "matches_local": true
-      },
-      {
-        "path": "assets/xinhan-clinic.webp",
-        "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/xinhan-clinic.webp",
-        "status": 200,
-        "bytes": 204786,
-        "sha256": "80666baf4f9eac629e251c6cfbc988811eff09ad0c2edfd287a1e3f2a1caa5b1",
-        "matches_local": true
-      }
-    ],
-    "all_match": true
-  },
   "booking_link_revision": {
     "current": [
       "https://web.cxms.com.tw/xha/post.php",
@@ -897,7 +985,7 @@
     ],
     "actual_booking_submitted": false
   },
-  "prior_full_qa_revision": "ffe972c480b2a35fb691df9d4bca2ffb58d31853",
+  "prior_full_qa_revision": "cc96dfc0b360197d1953df7dbb539f0e42d0aadf",
   "portraits": [
     {
       "theme": "light",
@@ -1549,6 +1637,201 @@
         }
       ],
       "all_match": true
+    },
+    {
+      "verified_at": "2026-12-13T17:05:10.431160+08:00",
+      "url": "https://johnshhuang.github.io/ting-han-tai-website/",
+      "deployed_commit": "ffe972c480b2a35fb691df9d4bca2ffb58d31853",
+      "run_id": 49090523482,
+      "run_url": "https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49090523482",
+      "conclusion": "success",
+      "files": [
+        {
+          "path": "index.html",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/",
+          "status": 200,
+          "bytes": 65562,
+          "sha256": "142ce75d310fc1024d92d48af80adeacb1e5884ff8d60415f8ea91441e813732",
+          "matches_local": true
+        },
+        {
+          "path": "assets/favicon.svg",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/favicon.svg",
+          "status": 200,
+          "bytes": 331,
+          "sha256": "3f46b7b443869cd5f33e0599b413a07f9b918257a34d02b90fc088d6f24fd1de",
+          "matches_local": true
+        },
+        {
+          "path": "assets/hand-sculpture.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/hand-sculpture.png",
+          "status": 200,
+          "bytes": 1834000,
+          "sha256": "cce99c4995dc2101b4dc2df24e9a0cf83a10cd6c570a268806ca02bf137ee31d",
+          "matches_local": true
+        },
+        {
+          "path": "assets/lecture-20261216-poster.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-poster.png",
+          "status": 200,
+          "bytes": 1186994,
+          "sha256": "f207f000dd67e07b074532f94edb477d48aefc83b74fef9d9b67bcfb05c473bf",
+          "matches_local": true
+        },
+        {
+          "path": "assets/lecture-20261216-poster.webp",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-poster.webp",
+          "status": 200,
+          "bytes": 185786,
+          "sha256": "4eda2d9dd5386fa790a695280d7f703b728b8df8407cfba1e377f2b411ba816e",
+          "matches_local": true
+        },
+        {
+          "path": "assets/lecture-20261216-program.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-program.png",
+          "status": 200,
+          "bytes": 690403,
+          "sha256": "9944d78c28cb9685170fdd41cb13c5e1bec0e0da53960443f72f61760bf8086b",
+          "matches_local": true
+        },
+        {
+          "path": "assets/lecture-20261216-program.webp",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/lecture-20261216-program.webp",
+          "status": 200,
+          "bytes": 180206,
+          "sha256": "d423d94edaadd321a85ef48fc0b9fb5af56b06cc518f7c15ca815942272a1562",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-finger-injury.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-finger-injury.png",
+          "status": 200,
+          "bytes": 2283197,
+          "sha256": "3c00d69e165892f84fa846920ecc8f0eabe2738ee0da2c862459d36eb641ab94",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-finger-injury.webp",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-finger-injury.webp",
+          "status": 200,
+          "bytes": 154402,
+          "sha256": "530cf97eec4b6ea55485c8ce3aade5bf9e63cbaae92684bc421a53aee16e2d65",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-hand-care.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-hand-care.png",
+          "status": 200,
+          "bytes": 2159289,
+          "sha256": "9060b1b4ffb420c2bb5eaa8955d939824822ed142248167ab8938892c0d43c67",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-hand-care.webp",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-hand-care.webp",
+          "status": 200,
+          "bytes": 131354,
+          "sha256": "aca6e4b1dfe0fdd077532065c5cb63f60c2e6a57546bd950001d3a7d2b653dff",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-healthy-living.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-healthy-living.png",
+          "status": 200,
+          "bytes": 2211216,
+          "sha256": "88a183f37402083b76d2559629702d1362331f5c89d2328a700df68b18011f31",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-healthy-living.webp",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-healthy-living.webp",
+          "status": 200,
+          "bytes": 161490,
+          "sha256": "9e522c75494166051c27c23109024bde502a94367dbb4a0975dd35776a0f3d09",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-prp.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-prp.png",
+          "status": 200,
+          "bytes": 2208165,
+          "sha256": "3dae205efc0da3c5705d096263ccd72cd3782a1136e1cde0d010794cbe4aa97e",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-prp.webp",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-prp.webp",
+          "status": 200,
+          "bytes": 161276,
+          "sha256": "27807ace5472b0592b4c69d3ef26462bf58facea61ca44235e8b69ab351602b7",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-thumb.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-thumb.png",
+          "status": 200,
+          "bytes": 1889499,
+          "sha256": "cf8789817ad39157ecc0c3443cc75ba29ece86f62fbcc23f062b723b78a07b8e",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-thumb.webp",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-thumb.webp",
+          "status": 200,
+          "bytes": 87360,
+          "sha256": "075a2e02d3d3f2f610b4e42dc363d1d74a837b8455e45b32842f4fa22b2b1d9c",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-trauma.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-trauma.png",
+          "status": 200,
+          "bytes": 2345502,
+          "sha256": "90b6106ac345cf39d94daa10e96191974dd2d63ba99330011eb8d3ff5ea38a93",
+          "matches_local": true
+        },
+        {
+          "path": "assets/news-trauma.webp",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/news-trauma.webp",
+          "status": 200,
+          "bytes": 179988,
+          "sha256": "54cd2ebd9fa8e1ee4214da5620e4046492220846e8c1fa658115f11e7da37e1b",
+          "matches_local": true
+        },
+        {
+          "path": "assets/ting-han-tai-portrait-dark.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/ting-han-tai-portrait-dark.png",
+          "status": 200,
+          "bytes": 1661780,
+          "sha256": "6131ed3fff70246688fc26e01004b8ec7d8e37469a2e42876b48cf1be6dfe2ff",
+          "matches_local": true
+        },
+        {
+          "path": "assets/ting-han-tai-portrait-light.jpg",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/ting-han-tai-portrait-light.jpg",
+          "status": 200,
+          "bytes": 63844,
+          "sha256": "68c3c519de4f16b976f063d36d6f208ba4670e8fd2f8b69c3e836faaa0b77b8b",
+          "matches_local": true
+        },
+        {
+          "path": "assets/xinhan-clinic.png",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/xinhan-clinic.png",
+          "status": 200,
+          "bytes": 1093853,
+          "sha256": "08d2c755a1b84fd402dd57a55636ac4890eadd8fa45caafb81b09593bc625cc9",
+          "matches_local": true
+        },
+        {
+          "path": "assets/xinhan-clinic.webp",
+          "url": "https://johnshhuang.github.io/ting-han-tai-website/assets/xinhan-clinic.webp",
+          "status": 200,
+          "bytes": 204786,
+          "sha256": "80666baf4f9eac629e251c6cfbc988811eff09ad0c2edfd287a1e3f2a1caa5b1",
+          "matches_local": true
+        }
+      ],
+      "all_match": true
     }
   ],
   "portrait_revision_history": [
@@ -1608,12 +1891,13 @@
   ],
   "qa_provenance": {
     "date": "2026-12-13",
-    "site_revision": "cc96dfc0b360197d1953df7dbb539f0e42d0aadf",
+    "site_revision": "1d17b17805954d64216161788a8af1fa4bbbe654",
     "fresh_browser_run": true,
     "viewport_widths_css_px": [
       320,
       340,
       360,
+      361,
       374,
       375,
       377,
@@ -1624,32 +1908,46 @@
       430,
       440,
       441,
-      450,
       500,
       600,
       680,
       681,
+      700,
+      701,
       720,
+      750,
+      751,
       760,
       761,
       768,
       820,
       900,
       901,
+      920,
       960,
+      961,
+      999,
       1000,
       1001,
       1024,
+      1090,
+      1091,
       1100,
       1101,
+      1220,
       1280,
+      1366,
       1440,
-      1728
+      1504,
+      1600,
+      1728,
+      1920,
+      2560
     ],
-    "layout_variants": 136,
+    "layout_variants": 392,
     "layout_issues": 0,
-    "interaction_checks_passed": 158,
-    "interaction_checks_total": 158,
+    "interaction_checks_passed": 316,
+    "interaction_checks_total": 316,
     "png_fallback_tests": [
       {
         "engine": "chromium",
@@ -1700,16 +1998,16 @@
         "height": 960,
         "theme": "dark",
         "stats": {
-          "y": 104,
-          "header": 89,
-          "lastLink": 551,
+          "y": 96,
+          "header": 81,
+          "lastLink": 560,
           "width": 1440,
           "overflow": 0,
           "exp": "經歷合杏骨科診所前骨科主治醫師萬芳醫院前骨科主治醫師",
           "snapshot": 7,
           "publications": 8,
           "theme": "dark",
-          "poster": 603
+          "poster": 626
         },
         "mode": "keyboard",
         "newTab": true,
@@ -1727,16 +2025,16 @@
         "height": 844,
         "theme": "light",
         "stats": {
-          "y": 104,
-          "header": 73,
-          "lastLink": 466,
+          "y": 80,
+          "header": 65,
+          "lastLink": 441,
           "width": 390,
           "overflow": 0,
           "exp": "經歷合杏骨科診所前骨科主治醫師萬芳醫院前骨科主治醫師",
           "snapshot": 7,
           "publications": 8,
           "theme": "light",
-          "poster": 834
+          "poster": 823
         },
         "mode": "touch",
         "newTab": true,
@@ -1752,20 +2050,22 @@
     "shared_link_checks": [
       {
         "browser": "chromium",
+        "page": "motion.html",
         "width": 1440,
         "height": 960,
         "anchor": "lecture-20261216",
-        "top_px": 104,
-        "header_bottom_px": 89,
+        "top_px": 96,
+        "header_bottom_px": 81,
         "passed": true
       },
       {
         "browser": "webkit",
+        "page": "motion.html",
         "width": 390,
         "height": 844,
         "anchor": "lecture-20261216",
-        "top_px": 104,
-        "header_bottom_px": 73,
+        "top_px": 80,
+        "header_bottom_px": 65,
         "passed": true
       }
     ],
@@ -1776,6 +2076,62 @@
       "side_by_side": true,
       "original_urls": true,
       "above_program": true
+    },
+    "edition_switch_tests": [
+      {
+        "engine": "webkit",
+        "w": 390,
+        "h": 844,
+        "light": true,
+        "dark": true,
+        "links": "round trip",
+        "appointment": true,
+        "shapes": 4,
+        "errors": []
+      },
+      {
+        "engine": "chromium",
+        "w": 1440,
+        "h": 900,
+        "light": true,
+        "dark": true,
+        "links": "round trip",
+        "appointment": true,
+        "shapes": 4,
+        "errors": []
+      }
+    ],
+    "motion_picture_fallback": [
+      {
+        "engine": "chromium",
+        "names": [
+          "hand-crane.png",
+          "lecture-20261216-poster.png",
+          "news-hand-care.png",
+          "news-prp.png",
+          "news-finger-injury.png",
+          "news-thumb.png",
+          "news-healthy-living.png",
+          "news-trauma.png"
+        ]
+      },
+      {
+        "engine": "webkit",
+        "names": [
+          "hand-crane.png",
+          "lecture-20261216-poster.png",
+          "news-hand-care.png",
+          "news-prp.png",
+          "news-finger-injury.png",
+          "news-thumb.png",
+          "news-healthy-living.png",
+          "news-trauma.png"
+        ]
+      }
+    ],
+    "interaction_checks_per_page": {
+      "index.html": 158,
+      "motion.html": 158
     }
   },
   "preserved_elements": [
@@ -1788,8 +2144,8 @@
     "image assets"
   ],
   "image_delivery": {
-    "original_png_bytes": 16068118,
-    "webp_bytes": 1446648,
+    "original_png_bytes": 17418788,
+    "webp_bytes": 1704026,
     "original_pixels_retained_in_png": true,
     "files": [
       {
@@ -1854,7 +2210,15 @@
         "height": 1058,
         "before": 1093853,
         "after": 204786
+      },
+      {
+        "name": "hand-crane.png",
+        "width": 1254,
+        "height": 1254,
+        "before": 1350670,
+        "after": 257378
       }
     ]
-  }
+  },
+  "motion_html_sha256": "5f0d598c7fdc82238cc1635f9634fc398fd0a9b2c34fc6ee6b9cdf0212de61b6"
 }

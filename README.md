@@ -1,8 +1,10 @@
 # 戴廷翰醫師｜骨科・手外科
 
-[瀏覽網站](https://johnshhuang.github.io/ting-han-tai-website/) · [醫師經歷](https://johnshhuang.github.io/ting-han-tai-website/#about) · [12 月 16 日講座](https://johnshhuang.github.io/ting-han-tai-website/#lecture-20261216) · [門診資訊](https://johnshhuang.github.io/ting-han-tai-website/#clinics)
+[原版](https://johnshhuang.github.io/ting-han-tai-website/) · [第三版 · 紙鶴](https://johnshhuang.github.io/ting-han-tai-website/motion.html) · [醫師經歷](https://johnshhuang.github.io/ting-han-tai-website/#about) · [12 月 16 日講座](https://johnshhuang.github.io/ting-han-tai-website/#lecture-20261216) · [門診資訊](https://johnshhuang.github.io/ting-han-tai-website/#clinics)
 
-2026 年 12 月 13 日更新。GitHub Pages 已發布[網站版本 `cc96dfc`](https://github.com/johnshhuang/ting-han-tai-website/commit/cc96dfc0b360197d1953df7dbb539f0e42d0aadf)，可查閱[部署紀錄](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49091441418)及[驗收結果](VERIFICATION.md)。網站與原始碼皆公開，保留設計提案、待醫師核稿及 `noindex, nofollow` 標記。
+2026 年 12 月 13 日更新。GitHub Pages 已發布[網站版本 `1d17b17`](https://github.com/johnshhuang/ting-han-tai-website/commit/1d17b17805954d64216161788a8af1fa4bbbe654)，可查閱[部署紀錄](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49096202945)及[驗收結果](VERIFICATION.md)。網站與原始碼皆公開，保留設計提案、待醫師核稿及 `noindex, nofollow` 標記。
+
+原版仍為首頁。按下明暗模式右邊的「第三版」可進入紙鶴版，再按「原版」即可返回。兩頁共用深淺色偏好。
 
 ## 網站內容
 
@@ -13,11 +15,15 @@
 
 ## 預覽與編輯
 
-直接用瀏覽器開啟 `index.html`。也可以在此目錄執行 `python3 -m http.server 8000 --bind 127.0.0.1`，瀏覽 `http://127.0.0.1:8000/`。網站不需要建置步驟，離線時使用系統字型。
+直接用瀏覽器開啟 `index.html` 或 `motion.html`。也可以在此目錄執行 `python3 -m http.server 8000 --bind 127.0.0.1`，瀏覽 `http://127.0.0.1:8000/`。兩份 HTML 可直接預覽，離線時使用系統字型。
+
+改醫師資料、專長、學術發表、新聞或門診請編輯 `index.html`。紙鶴版的版面、樣式與摺紙互動放在 `design/`。更新後執行 `python3 design/render.py` 產生 `motion.html`，再以 `python3 design/render.py --check` 核對。兩個頁面一起提交，部署時會再次檢查。
 
 | 檔案 | 用途 |
 |---|---|
 | `index.html` | 內文、響應式樣式、主題切換、講座捷徑與圖片檢視器 |
+| `motion.html` | 第三版的靜態頁面，由 `design/render.py` 產生 |
+| `assets/hand-crane.*` | 紙雕手與紙鶴，含透明背景 WebP 與 PNG |
 | `assets/ting-han-tai-portrait-*` | 原版深淺色形象照，預設深色並記住訪客選擇 |
 | `assets/lecture-20261216-*` | 講座海報與流程表 |
 | `assets/xinhan-clinic.*` | 新翰骨科診所簡介 |
@@ -28,4 +34,4 @@
 
 ## 發布
 
-[GitHub Actions 工作流程](.github/workflows/pages.yml) 由維護人員在 Actions 手動執行 `Deploy website to GitHub Pages`。一般推送不會觸發部署。發布範圍僅為 `index.html`、`.nojekyll` 和 `assets/`。更新說明或驗收紀錄時不必重新部署。
+[GitHub Actions 工作流程](.github/workflows/pages.yml) 由維護人員在 Actions 手動執行 `Deploy website to GitHub Pages`。一般推送不會觸發部署。發布範圍僅為 `index.html`、`motion.html`、`.nojekyll` 和 `assets/`。更新說明或驗收紀錄時不必重新部署。

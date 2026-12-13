@@ -1,5 +1,14 @@
 # 戴廷翰官網驗收紀錄
 
+## 2026 年 12 月 13 日 · 第三版「紙鶴」
+
+[原版](https://johnshhuang.github.io/ting-han-tai-website/)與[紙鶴版](https://johnshhuang.github.io/ting-han-tai-website/motion.html)均已部署。[網站版本 `1d17b17`](https://github.com/johnshhuang/ting-han-tai-website/commit/1d17b17805954d64216161788a8af1fa4bbbe654)的 [GitHub Pages 工作流程](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49096202945)成功。兩頁與 24 個素材檔在未登入的公開網址皆回應 HTTP 200，SHA-256 與發布版本一致。[逐檔結果](verification.json)
+
+- 確認「第三版」緊鄰明暗模式右側，兩頁可往返並保留主題。新頁保留經歷、四項專長、八篇研究、七則新聞與講座、各院所資訊和外部連結。
+- 在 Chromium、WebKit 測試 49 種寬度（320 至 2560 像素），兩頁深淺主題共 392 組版面。檢視 46 張定稿截圖，兩頁靜態檢查均無錯誤或警告。
+- 兩頁各 158 項互動測試、39 項內容與版本比對通過。紙鶴版的八張頁內 WebP 均測過 PNG 備援。公開頁另測桌機鍵盤、手機觸控模擬、四個摺紙圖案、掛號入口及講座流程表。攔截 Facebook 出站請求核對兩個貼文網址，未送出預約或操作社群帳號。
+- 手機採瀏覽器模擬，尚未測試實機。既有醫療文案的核稿與索引設定維持原狀。
+
 ## 2026 年 12 月 13 日 · 講座 Facebook 按鈕
 
 [12 月 16 日講座](https://johnshhuang.github.io/ting-han-tai-website/#lecture-20261216)已更新至[版本 `cc96dfc`](https://github.com/johnshhuang/ting-han-tai-website/commit/cc96dfc0b360197d1953df7dbb539f0e42d0aadf)。[GitHub Pages 部署](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49091441418)成功，首頁與 22 個素材均回應 HTTP 200，逐檔 SHA-256 一致。[完整驗收結果](verification.json)
