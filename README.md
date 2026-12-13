@@ -1,40 +1,31 @@
-# 戴廷翰醫師｜官網設計提案
+# 戴廷翰醫師｜骨科・手外科
 
-單頁靜態網站，預設深色，可切換米白淺色並記住偏好。使用 Andrew 提供的醫師形象照，首頁以醫師姓名為主標題，包含醫師背景、四項診療專長、八篇學術發表、六個新聞／活動來源連結，以及兩間院所的簡介與官方預約入口。
+[瀏覽網站](https://johnshhuang.github.io/ting-han-tai-website/) · [醫師經歷](https://johnshhuang.github.io/ting-han-tai-website/#about) · [12 月 16 日講座](https://johnshhuang.github.io/ting-han-tai-website/#lecture-20261216) · [門診資訊](https://johnshhuang.github.io/ting-han-tai-website/#clinics)
 
-**目前為設計提案，GitHub Pages 已有可瀏覽版本，內容仍待醫師核稿。**
+2026 年 12 月 13 日更新。GitHub Pages 已發布[網站版本 `3d385c3`](https://github.com/johnshhuang/ting-han-tai-website/commit/3d385c3ab743b5b854569f068bff1c8a0bcab108)，可查閱[部署紀錄](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/49081968984)及[驗收結果](VERIFICATION.md)。網站與原始碼皆公開，保留設計提案、待醫師核稿及 `noindex, nofollow` 標記。
 
-2026-10-26 最新版已發布 GitHub Pages：淺色模式已恢復原版「S__70639723.jpg」，深色模式保留黑底照片，切換時同步更新。已恢復先前通過 47 項檢查的同一版公開檔案；本次線上首頁與兩張照片皆 HTTP 200，SHA-256 與本機相同。六則新聞稿、八篇學術發表與院所掛號連結保留。
+## 網站內容
 
-公開網址：https://johnshhuang.github.io/ting-han-tai-website/
+- 戴廷翰醫師現任新翰骨科診所院長、豐榮醫院骨科主治醫師。合杏骨科診所列於過去經歷。
+- 門診區提供三峽新翰骨科診所與新店豐榮醫院的官方預約入口及班表。實際診次以院方最新公告為準。本站不收取預約或病歷資料。
+- 新聞稿共七則。12 月 16 日「預防醫學 強骨樂活」健康講座列於首則，含海報與活動流程表。首頁捷徑於臺灣時間 2026 年 12 月 16 日 15:20 隱藏，新聞稿與分享連結繼續保留。
+- 既有四項診療專長與八篇學術發表均保留。研究包含五篇回顧研究，其中兩篇明列統合分析，另有三篇 NEJM Images。
 
-本次網站部署 commit：`3e62f5fa5e8c360a7b9ee742fa302ebad618579f`；[GitHub Actions 成功紀錄](https://github.com/johnshhuang/ting-han-tai-website/actions/runs/40349945719)。
+## 預覽與編輯
 
-## 預覽
+直接用瀏覽器開啟 `index.html`。也可以在此目錄執行 `python3 -m http.server 8000 --bind 127.0.0.1`，瀏覽 `http://127.0.0.1:8000/`。網站不需要建置步驟，離線時使用系統字型。
 
-直接用瀏覽器開啟 `index.html`，或在此目錄執行 `python3 -m http.server 8000` 後開啟 `http://localhost:8000`。無須 npm、建置或 API key。Google Fonts 需要網路；離線時使用系統字型。
+| 檔案 | 用途 |
+|---|---|
+| `index.html` | 內文、響應式樣式、主題切換、講座捷徑與圖片檢視器 |
+| `assets/ting-han-tai-portrait-*` | 原版深淺色形象照，預設深色並記住訪客選擇 |
+| `assets/lecture-20261216-*` | 講座海報與流程表 |
+| `assets/xinhan-clinic.*` | 新翰骨科診所簡介 |
+| `assets/news-*` | 六張原創示意圖 |
+| [CONTENT-SOURCES.md](CONTENT-SOURCES.md) | 來源、編輯說明與原創配圖紀錄 |
 
-## GitHub Pages
+講座、診所與新聞插圖以同尺寸 WebP 顯示，保留原始 PNG。圖片檢視器提供放大及原圖連結。停用 JavaScript 時仍可直接開啟三張原圖。
 
-已附 `.github/workflows/pages.yml`，只在手動啟動時部署，不會因一般 push 自動發布。發布前先在 repository 的 Settings → Pages 選擇 GitHub Actions，確認網站內容與公開範圍，再執行 `Deploy website to GitHub Pages`。
+## 發布
 
-Workflow 僅發布 `index.html`、`assets/` 與 `.nojekyll`，不發布 README 或內部來源筆記。設定依 [GitHub 官方文件](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。本次 GitHub Actions run `40349945719` 已成功；最新網站與配圖已完成線上 HTTP／雜湊驗證，詳見 VERIFICATION.md 與 verification.json。
-
-作為正式官網採用前仍需醫師本人核稿、最新執業與診次核對。現有網站保留頁尾設計提案標記及 `noindex` metadata；`noindex` 不是存取控制，repository 與 Pages 現在皆為公開。
-
-## 編輯
-
-- `index.html`：所有內容、設計 token、響應式 CSS 與少量互動 JS。
-- `assets/ting-han-tai-portrait-light.jpg`、`assets/ting-han-tai-portrait-dark.png`：Andrew 提供的淺底／黑底醫師照片，隨主題切換；兩張原圖皆未修改。
-- `assets/hand-sculpture.png`：第一版原創雕塑意象，保留歷史素材，現行首頁不載入。
-- `assets/favicon.svg`：原創 T. 字母識別。
-- `assets/news-*.png`：六張內建 imagegen 製作的原創新聞配圖，來源與最終 prompt 見 CONTENT-SOURCES.md。
-- `CONTENT-SOURCES.md`：內容來源、編輯界線與圖像 prompt。
-
-未放未確認的醫師個人班表、萬芳現職聲明、病患影像、成功率、病歷表單或療效保證。網站只連往院所正式入口，不代收掛號或個資。
-
-## 本次資料整理重點
-
-- 院所：補兩間院所的簡介、介紹頁與官方預約入口。合杏預約入口已依使用者指定更新為 https://hcbone-booking.hixcare.tw/，確認 HTTP 200 與頁面標題；官網與電話入口保留。
-- 新聞稿：六則報導／講座卡片集中呈現，搭配六張原創主題示意圖。第六則已使用使用者補充的完整標題，並以診所公告核對同一中時網址；媒體發布日尚未確認，故不顯示日期。不同分享／追蹤網址不重複計入。
-- 論文：五篇回顧研究（其中兩篇明確含 meta-analysis）及三篇 NEJM Images。依原刊標示類型，未宣稱五篇皆為 meta-analysis。
+[GitHub Actions 工作流程](.github/workflows/pages.yml) 由維護人員在 Actions 手動執行 `Deploy website to GitHub Pages`。一般推送不會觸發部署。發布範圍僅為 `index.html`、`.nojekyll` 和 `assets/`。更新說明或驗收紀錄時不必重新部署。
